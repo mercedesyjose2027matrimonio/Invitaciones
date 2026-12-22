@@ -156,7 +156,7 @@ const mini=env.querySelector('.mini');env.classList.add('gira');
 mini.animate([{transform:'translateY(-112%) rotateY(0deg) rotateZ(0deg)',easing:'ease-in-out'},{transform:'translateY(-112%) rotateY(0deg) rotateZ(90deg)',offset:.55,easing:'ease-in'},{transform:'translateY(-112%) rotateY(90deg) rotateZ(90deg)'}],{delay:700,duration:1700,fill:'forwards'}).onfinish=()=>{
 mini.style.visibility='hidden';document.body.appendChild(g);
 g.animate([{transform:T(x,y,k,-90)},{transform:T(0,0,1,0)}],{duration:1300,fill:'forwards',easing:'cubic-bezier(.2,.5,.3,1)'}).onfinish=()=>{mostrar();g.remove()}}}
-const G={"x": ["Karla y Pulga", "p"]};
+const G={"x": ["Karla y Víctor", "p"]};
 const inv=G["x"];
 if(inv){const [n,t]=inv;document.getElementById('para').innerHTML='';document.getElementById('para').append('Para: '+n,document.createElement('br'));
 const varios=t=='p'||t=='f';
